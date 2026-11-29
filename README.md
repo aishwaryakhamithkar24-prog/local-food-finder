@@ -1,4 +1,4 @@
-# Sustainable Meal Discovery & Cuisine (SMDC)
+# Sustainable Meal Discovery & Cuisine
 
 ## About the Project
 SMDC is a full-stack web application for discovering restaurants and exploring sustainable food choices.
